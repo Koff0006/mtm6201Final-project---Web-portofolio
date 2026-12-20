@@ -6,9 +6,9 @@
 
 body{
      margin: 0;
-     font-family: Arial, sans-serif;
+     font-family:Arial, sans-serif;
      color: #463d32;
-     background-color: #f5f0f5;
+     background-color: #f5f0e5;
 
     header{
     background-color: #78936b;
@@ -29,57 +29,159 @@ body{
         padding: 8px 12px;
         transition: background-color 0.3s;
     }
-    nav a {
-                background-color: #463d32;
+    nav a :hover{
+         background-color: #463d32;
         border-radius: 5px;
-    
     }
+    nav a:focus-visible {
+        outline: 2px solid white;
+        offset: 3px;
+    }
+    main{
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+
+    
+    
 
     .welcome{
         text-align: center;
-        padding: 80 px 20px;
+        padding: 80px 20px;
     }
 
-    Welcome h2{
+    .welcome h2{
          font-size: 36px;
         color: #463032;
     }
-       
+       f
     
 }   .welcome p{
        font-size: 18px;
        margin-bottom: 25px;
 }
 
+.welcome img {
+    background-color:block;
+    width : 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 25px auto;
+    
+}
+
 .welcome a {
+    display: inline-block;
     background-color: #78936b;
     color: white;
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
 }
+    
 
-footer{
-    background-color: #463d32;
-    color: white;
-    tect-align: center;
-    padding: 20px
+section h2{
+    text-align: center;
+    color:#78936b;
+    font-size: 32px;
 }
 
-main{
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 20px;
-}
 
 section h3{
     margin-top:35px;
 margin-bottom: 8px;
 }
-
 section p{
     margin-top: 0;
     line-height: 1.6;
 }
+    
+
+.menu-section{
+    text-align: center;
+    padding: 30px 20px
+
+}
+
+.menu-section h3{
+    background-color: #dce6d3;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+.visit-section{
+    text-align: center;
+    padding: 30px 20px;
 
 
+}
+.visit-section h3{
+    color: #78936b;
+    margin-top: 30px;
+}
+
+footer{
+    background-color: #463d32;
+    color: white;
+    text-align: center;
+    padding: 20px
+}
+
+
+
+
+
+
+@media (max-width: 600px){
+    header{
+        padding: 15px;
+    }
+    nav a{
+        display: inline-block;
+        margin: 5px;
+    }
+    .welcome{
+        padding: 40px 15px;
+    }
+    .welcome h2{
+        font-size: 28px;
+    }
+    .main{
+        padding: 15px;
+    }
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px ){
+    .welcome{
+        padding: 60px 25px:
+        
+    }
+    .welcome h2{
+        font-size: 32px;
+    }
+    .main{
+        padding: 25px;
+    }
+
+    @media screen {
+        .welcome{
+            padding: 100px 30px;
+
+        }
+    }
+   
+    .welcome h2{
+        font-size: 42px;
+    }
+
+    .welcome img{
+        max-width: 550px;
+    }
+
+    main{
+        padding:30px;
+    }
+}
