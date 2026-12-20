@@ -185,3 +185,20 @@ footer{
         padding:30px;
     }
 }
+
+.menu-item{
+    background-color: #dce6d3;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    color:#463d32;
+    background-color: transparent;
+    padding: 0;
+    margin-top 0;
+    
+
+}
